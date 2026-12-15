@@ -134,23 +134,32 @@ export default function ProjectsPage() {
               <Film size={13} /> SITE WALKTHROUGH FILMS
             </span>
             <h2 style={{ color: '#fff' }}>
-              Independent House
+              Completed projects
               <br />
               <em>live site tours.</em>
             </h2>
           </div>
           <div>
             <p style={{ color: '#cfd4cd', marginBottom: '18px' }}>
-              Watch both handover walkthrough films covering living hall POP
-              ceilings, marble TV joinery, modular kitchen, sliding wardrobes,
-              LED granite steps, and designer bath suites.
+              Watch our real handover walkthrough films from Independent House
+              (left) and Al-Balushi Medical Center (right), showcasing completed
+              ceilings, glass partitions, modular joinery, and finished rooms.
             </p>
-            <Link
-              className="btn btn-gold"
-              href="/projects/independent-house"
-            >
-              Explore all 15 site photos <ArrowUpRight size={16} />
-            </Link>
+            <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
+              <Link
+                className="btn btn-gold"
+                href="/projects/independent-house"
+              >
+                Independent House (15 photos) <ArrowUpRight size={16} />
+              </Link>
+              <Link
+                className="text-link light-link"
+                href="/projects/al-balushi-medical-center"
+                style={{ alignSelf: 'center' }}
+              >
+                Al-Balushi Medical Center (8 photos) <ArrowUpRight size={16} />
+              </Link>
+            </div>
           </div>
         </div>
 
@@ -161,14 +170,14 @@ export default function ProjectsPage() {
                 controls
                 playsInline
                 preload="metadata"
-                poster="/images/site/grand-hall-understair-led.jpg"
+                poster="/images/independent-house/ih-01-living-hall-ceiling.jpg"
               >
                 <source src="/videos/site-walkthrough.mp4" type="video/mp4" />
                 Your browser does not support video playback.
               </video>
             </div>
             <div className="case-video-caption">
-              <span>FILM 01</span>
+              <span>FILM 01 · INDEPENDENT HOUSE</span>
               <h3>Living Hall, Kitchen &amp; Suites Tour</h3>
             </div>
           </div>
@@ -179,15 +188,15 @@ export default function ProjectsPage() {
                 controls
                 playsInline
                 preload="metadata"
-                poster="/images/site/porch-entrance-elevation.jpg"
+                poster="/images/al-balushi/al-balushi-8036.jpg"
               >
                 <source src="/videos/site-walkthrough-2.mp4" type="video/mp4" />
                 Your browser does not support video playback.
               </video>
             </div>
             <div className="case-video-caption">
-              <span>FILM 02</span>
-              <h3>Porch Entry, Ceilings &amp; Joinery Tour</h3>
+              <span>FILM 02 · AL-BALUSHI MEDICAL CENTER</span>
+              <h3>Diagnostic Wing, Lounge &amp; Corridors Tour</h3>
             </div>
           </div>
         </div>

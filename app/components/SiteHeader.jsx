@@ -2,7 +2,8 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { ArrowUpRight, Home, Menu, X } from 'lucide-react';
+import { ArrowUpRight, Menu, X } from 'lucide-react';
+import BrandLogo from './BrandLogo';
 
 const navLinks = [
   { label: 'Home', href: '/' },
@@ -19,14 +20,8 @@ export default function SiteHeader() {
 
   return (
     <header className="header">
-      <Link className="brand" href="/" onClick={closeMenu}>
-        <span className="brand-mark">
-          <Home size={18} strokeWidth={1.75} />
-        </span>
-        <span>
-          <b>Brothers</b>
-          <small>CONSTRUCTION &amp; INTERIORS</small>
-        </span>
+      <Link className="brand-link" href="/" onClick={closeMenu}>
+        <BrandLogo />
       </Link>
 
       <nav className={menuOpen ? 'nav open' : 'nav'}>

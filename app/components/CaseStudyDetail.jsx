@@ -106,7 +106,7 @@ export default function CaseStudyDetail({ project, related }) {
               <br />
               <em>Built for longevity.</em>
             </h2>
-            <p className="lead" style={{ marginTop: '24px', fontSize: '15px' }}>
+            <p className="lead" style={{ marginTop: '24px' }}>
               {project.narrative}
             </p>
 
@@ -159,12 +159,18 @@ export default function CaseStudyDetail({ project, related }) {
             </div>
             <p style={{ color: '#cfd4cd' }}>
               Recorded directly on site at handover — explore the completed
-              living hall, profile-LED ceilings, modular kitchen, sliding
-              wardrobes, porch, and bath suites.
+              interiors, architectural finishes, and execution details of{' '}
+              {project.name}.
             </p>
           </div>
 
-          <div className="case-videos-grid">
+          <div
+            className={
+              projectVideos.length === 1
+                ? 'case-videos-grid case-videos-single'
+                : 'case-videos-grid'
+            }
+          >
             {projectVideos.map((vid, idx) => (
               <div className="case-video-card" key={vid.src}>
                 <div className="case-video-frame">
@@ -219,7 +225,7 @@ export default function CaseStudyDetail({ project, related }) {
               ))}
             </div>
           ) : (
-            <p style={{ maxWidth: '340px', fontSize: '12px', lineHeight: 1.8, color: 'var(--muted)', margin: 0 }}>
+            <p className="case-zones-hint">
               Click any zone photograph below to inspect architectural lighting,
               glass partitions, and custom joinery in full view.
             </p>

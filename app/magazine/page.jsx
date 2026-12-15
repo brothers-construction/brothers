@@ -171,7 +171,8 @@ export default function MagazinePage() {
               <h2>{reading.title}</h2>
               <p
                 style={{
-                  fontSize: '12px',
+                  fontSize: '14.5px',
+                  fontWeight: 600,
                   color: '#8a7856',
                   marginBottom: '18px',
                 }}

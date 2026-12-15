@@ -1,15 +1,17 @@
 'use client';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import {
+  ArrowUp,
   ArrowUpRight,
   Clock,
   Facebook,
-  Home,
   Instagram,
   Linkedin,
   MapPin,
   Phone,
 } from 'lucide-react';
+import BrandLogo from './BrandLogo';
 
 function WhatsAppIcon({ size = 18 }) {
   return (
@@ -37,19 +39,26 @@ function WhatsAppIcon({ size = 18 }) {
 }
 
 export default function SiteFooter() {
+  const [showTop, setShowTop] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 120);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
     <>
       <footer className="footer">
         <div className="footer-top">
           <div className="footer-brand-col">
-            <Link className="brand footer-brand" href="/">
-              <span className="brand-mark">
-                <Home size={18} strokeWidth={1.75} />
-              </span>
-              <span>
-                <b>Brothers</b>
-                <small>CONSTRUCTION &amp; INTERIORS</small>
-              </span>
+            <Link className="brand-link" href="/">
+              <BrandLogo dark />
             </Link>
             <p className="footer-tagline">
               Patna’s premier bespoke architectural, turnkey construction, and
@@ -116,6 +125,18 @@ export default function SiteFooter() {
           </div>
         </div>
       </footer>
+
+      {showTop && (
+        <button
+          type="button"
+          className="back-to-top-fab"
+          onClick={scrollToTop}
+          aria-label="Move to top of page"
+          title="Back to top"
+        >
+          <ArrowUp size={20} strokeWidth={2.2} />
+        </button>
+      )}
 
       <a
         className="whatsapp"

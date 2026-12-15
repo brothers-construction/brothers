@@ -41,9 +41,9 @@ export const projects = [
   {
     slug: 'al-balushi-medical-center',
     name: 'Al-Balushi Medical Center',
-    type: 'PATNA, BIHAR · 8 ZONES DELIVERED',
+    type: 'PATNA, BIHAR · 8 ZONES DELIVERED + 1 VIDEO',
     location: 'Patna, Bihar',
-    zonesLabel: '8 ZONES DELIVERED',
+    zonesLabel: '8 ZONES + 1 VIDEO',
     photoCount: 8,
     verified: true,
     area: '6,400 sq. ft.',
@@ -51,6 +51,13 @@ export const projects = [
     duration: '5 Months',
     status: 'Turnkey Delivered',
     image: '/images/al-balushi/al-balushi-8036.jpg',
+    videos: [
+      {
+        title: 'Al-Balushi Medical Center — Complete Site Walkthrough',
+        src: '/videos/site-walkthrough-2.mp4',
+        poster: '/images/al-balushi/al-balushi-8036.jpg',
+      },
+    ],
     tag: 'Healthcare & Clinics',
     summary:
       'A complete turnkey healthcare interior covering patient-facing corridors, clinical testing wings, executive director lounge, and administrative cabins.',
@@ -191,9 +198,9 @@ export const projects = [
   {
     slug: 'independent-house',
     name: 'Independent House',
-    type: 'PATNA, BIHAR · 15 ZONES DELIVERED + 2 VIDEOS',
+    type: 'PATNA, BIHAR · 15 ZONES DELIVERED + 1 VIDEO',
     location: 'Patna, Bihar',
-    zonesLabel: '15 ZONES + 2 VIDEOS',
+    zonesLabel: '15 ZONES + 1 VIDEO',
     photoCount: 15,
     verified: true,
     area: '4,600 sq. ft.',
@@ -203,14 +210,9 @@ export const projects = [
     image: '/images/independent-house/ih-01-living-hall-ceiling.jpg',
     videos: [
       {
-        title: 'Living Hall, Kitchen & Suites Tour',
+        title: 'Independent House — Living Hall, Kitchen & Suites Tour',
         src: '/videos/site-walkthrough.mp4',
         poster: '/images/independent-house/ih-01-living-hall-ceiling.jpg',
-      },
-      {
-        title: 'Porch Entry, Ceilings & Joinery Tour',
-        src: '/videos/site-walkthrough-2.mp4',
-        poster: '/images/independent-house/ih-13-main-entrance-door.jpg',
       },
     ],
     tag: 'Luxury Interiors',
