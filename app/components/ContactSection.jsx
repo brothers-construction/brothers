@@ -8,7 +8,7 @@ export default function ContactSection({ defaultService = '' }) {
   return (
     <section className="contact section-pad" id="contact">
       <div className="contact-copy">
-        <span className="eyebrow">06 / LET&apos;S BEGIN</span>
+        <span className="eyebrow">LET&apos;S BEGIN</span>
         <h2>
           Let&apos;s make
           <br />
@@ -36,11 +36,11 @@ export default function ContactSection({ defaultService = '' }) {
           <div>
             <small>WHATSAPP CHAT</small>
             <a
-              href="https://wa.me/918507069414"
+              href="https://wa.me/919582094524"
               target="_blank"
               rel="noreferrer"
             >
-              <b>+91 85070 69414</b>
+              <b>+91 95820 94524</b>
             </a>
           </div>
         </div>
@@ -50,8 +50,8 @@ export default function ContactSection({ defaultService = '' }) {
           </span>
           <div>
             <small>WRITE TO US</small>
-            <a href="mailto:hello@brothersconstruction.in">
-              <b>hello@brothersconstruction.in</b>
+            <a href="mailto:info@brothersconstructions.in">
+              <b>info@brothersconstructions.in</b>
             </a>
           </div>
         </div>

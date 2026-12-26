@@ -680,8 +680,8 @@ export const magazineArticles = [
 ];
 
 export const studioStats = [
-  { value: '12+', label: 'Years of Integrated Practice' },
-  { value: '68+', label: 'Residences & Studios Delivered' },
+  { value: '5+', label: 'Years of Integrated Practice' },
+  { value: '50', label: 'Project Build & Delivered' },
   { value: '4.8L', label: 'Sq. Ft. Designed & Built' },
   { value: '100%', label: 'In-House Design & Site Supervision' },
 ];

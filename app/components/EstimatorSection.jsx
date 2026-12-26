@@ -41,7 +41,7 @@ export default function EstimatorSection() {
   return (
     <section className="estimator section-pad" id="estimator">
       <div className="estimator-intro">
-        <span className="eyebrow light">04 / PLAN WITH CLARITY</span>
+        <span className="eyebrow light">PLAN WITH CLARITY</span>
         <h2>
           A first look at
           <br />

@@ -219,7 +219,7 @@ export default function TransformationSlider() {
         {/* 01. CONSTRUCTION BEFORE & AFTER */}
         <div className="ba-block">
           <div className="ba-copy">
-            <span className="eyebrow">01 / CONSTRUCTION BEFORE &amp; AFTER</span>
+            <span className="eyebrow">CONSTRUCTION BEFORE &amp; AFTER</span>
             <h3>
               Structural Frame to <em>Finished Build.</em>
             </h3>
@@ -255,7 +255,7 @@ export default function TransformationSlider() {
         {/* 02. INTERIOR BEFORE & AFTER */}
         <div className="ba-block">
           <div className="ba-copy">
-            <span className="eyebrow">02 / INTERIOR BEFORE &amp; AFTER</span>
+            <span className="eyebrow">INTERIOR BEFORE &amp; AFTER</span>
             <h3>
               2D Blueprint to <em>Luxury Living.</em>
             </h3>

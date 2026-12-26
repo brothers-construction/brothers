@@ -177,7 +177,7 @@ export default function ProjectsPage() {
               </video>
             </div>
             <div className="case-video-caption">
-              <span>FILM 01 · INDEPENDENT HOUSE</span>
+              <span>INDEPENDENT HOUSE</span>
               <h3>Living Hall, Kitchen &amp; Suites Tour</h3>
             </div>
           </div>
@@ -195,7 +195,7 @@ export default function ProjectsPage() {
               </video>
             </div>
             <div className="case-video-caption">
-              <span>FILM 02 · AL-BALUSHI MEDICAL CENTER</span>
+              <span>AL-BALUSHI MEDICAL CENTER</span>
               <h3>Diagnostic Wing, Lounge &amp; Corridors Tour</h3>
             </div>
           </div>

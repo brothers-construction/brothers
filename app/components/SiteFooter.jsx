@@ -8,6 +8,7 @@ import {
   Facebook,
   Instagram,
   Linkedin,
+  Mail,
   MapPin,
   Phone,
 } from 'lucide-react';
@@ -74,11 +75,14 @@ export default function SiteFooter() {
                 <Phone size={13} /> +91 85070 69414
               </a>
               <a
-                href="https://wa.me/918507069414"
+                href="https://wa.me/919582094524"
                 target="_blank"
                 rel="noreferrer"
               >
-                <WhatsAppIcon size={14} /> WhatsApp Chat: +91 85070 69414
+                <WhatsAppIcon size={14} /> WhatsApp Chat: +91 95820 94524
+              </a>
+              <a href="mailto:info@brothersconstructions.in">
+                <Mail size={14} /> info@brothersconstructions.in
               </a>
               <span>
                 <Clock size={13} /> Hours: Mon – Sat, 10:00 AM – 8:00 PM
@@ -106,7 +110,7 @@ export default function SiteFooter() {
           </span>
           <div className="socials">
             <a
-              href="https://wa.me/918507069414"
+              href="https://wa.me/919582094524"
               target="_blank"
               rel="noreferrer"
               aria-label="WhatsApp"
@@ -140,11 +144,11 @@ export default function SiteFooter() {
 
       <a
         className="whatsapp"
-        href="https://wa.me/918507069414"
+        href="https://wa.me/919582094524"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        title="WhatsApp Chat: +91 85070 69414"
+        title="WhatsApp Chat: +91 95820 94524"
       >
         <WhatsAppIcon size={20} />
       </a>

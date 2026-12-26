@@ -120,15 +120,9 @@ export default function Home() {
           >
             →
           </button>
-          <span className="hero-count">
-            0{activeSlide + 1} <i>/ 0{heroSlides.length}</i>
-          </span>
         </div>
 
         <div className="hero-bottom">
-          <span>
-            0{activeSlide + 1} — 0{heroSlides.length} / SELECTED WORK
-          </span>
           <span>FRAZER ROAD · PATNA · BIHAR</span>
           <a href="#about">
             SCROLL TO EXPLORE <ArrowDownRight size={14} />
@@ -140,7 +134,7 @@ export default function Home() {
       <section className="intro section-pad" id="about">
         <div className="intro-main">
           <span className="eyebrow">
-            <span /> 01 / THE STUDIO
+            <span /> THE STUDIO
           </span>
           <h2>
             Good spaces don&apos;t
@@ -177,12 +171,12 @@ export default function Home() {
 
           <div className="intro-stats-row">
             <div>
-              <strong>12+</strong>
-              <span>Years Practice</span>
+              <strong>5+</strong>
+              <span>Years</span>
             </div>
             <div>
-              <strong>68+</strong>
-              <span>Projects Built</span>
+              <strong>50</strong>
+              <span>Project Build</span>
             </div>
             <div>
               <strong>100%</strong>
@@ -200,7 +194,7 @@ export default function Home() {
       <section className="services section-pad" id="services">
         <div className="section-head">
           <div>
-            <span className="eyebrow">02 / ARCHITECTURAL &amp; CIVIL MASTERY</span>
+            <span className="eyebrow">ARCHITECTURAL &amp; CIVIL MASTERY</span>
             <h2>
               Six Pillars of
               <br />
@@ -221,7 +215,6 @@ export default function Home() {
                   <span className="service-badge">
                     <Icon size={20} />
                   </span>
-                  <span className="service-no">{s.n}</span>
                 </div>
                 <h3 className="service-title">{s.title}</h3>
                 <p className="service-desc">{s.desc}</p>
@@ -261,7 +254,7 @@ export default function Home() {
       <section className="projects section-pad" id="projects">
         <div className="cs-head-bar" style={{ marginBottom: '36px' }}>
           <div>
-            <span className="eyebrow">03 / PORTFOLIO</span>
+            <span className="eyebrow">PORTFOLIO</span>
             <h2>
               Projects &amp;{' '}
               <em>Case Studies</em>
@@ -328,7 +321,7 @@ export default function Home() {
       <section className="process section-pad" id="process">
         <div className="section-head">
           <div>
-            <span className="eyebrow">05 / OUR APPROACH</span>
+            <span className="eyebrow">OUR APPROACH</span>
             <h2>
               Clear steps.
               <br />
@@ -343,7 +336,6 @@ export default function Home() {
         <div className="process-grid process-grid-5">
           <div className="process-step">
             <div className="process-step-top">
-              <span>01</span>
               <span className="process-icon-box">
                 <Compass size={18} />
               </span>
@@ -356,7 +348,6 @@ export default function Home() {
           </div>
           <div className="process-step">
             <div className="process-step-top">
-              <span>02</span>
               <span className="process-icon-box">
                 <PencilRuler size={18} />
               </span>
@@ -369,7 +360,6 @@ export default function Home() {
           </div>
           <div className="process-step">
             <div className="process-step-top">
-              <span>03</span>
               <span className="process-icon-box">
                 <HardHat size={18} />
               </span>
@@ -382,7 +372,6 @@ export default function Home() {
           </div>
           <div className="process-step">
             <div className="process-step-top">
-              <span>04</span>
               <span className="process-icon-box">
                 <CheckCircle2 size={18} />
               </span>
@@ -395,16 +384,12 @@ export default function Home() {
           </div>
           <div className="process-step">
             <div className="process-step-top">
-              <span>05</span>
               <span className="process-icon-box">
                 <KeyRound size={18} />
               </span>
             </div>
             <h3>Handover</h3>
-            <p>
-              We walk through every detail and hand over a space ready to live
-              in.
-            </p>
+            <p>Premium Project Handover &amp; Deep Cleaning</p>
           </div>
         </div>
       </section>

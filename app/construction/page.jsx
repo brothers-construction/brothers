@@ -45,7 +45,7 @@ export default function ConstructionPage() {
       <section className="cap-section section-pad">
         <div className="section-head">
           <div>
-            <span className="eyebrow">01 / EXECUTION DIVISIONS</span>
+            <span className="eyebrow">EXECUTION DIVISIONS</span>
             <h2>
               Built with precision.
               <br />
@@ -94,7 +94,7 @@ export default function ConstructionPage() {
       <section className="process section-pad">
         <div className="section-head">
           <div>
-            <span className="eyebrow">02 / SITE QUALITY PROTOCOL</span>
+            <span className="eyebrow">SITE QUALITY PROTOCOL</span>
             <h2>
               How we build
               <br />
@@ -108,7 +108,6 @@ export default function ConstructionPage() {
         </div>
         <div className="process-grid">
           <div className="process-step">
-            <span>01</span>
             <h3>Soil &amp; Survey</h3>
             <p>
               Geotechnical testing, contour mapping, and structural footing
@@ -116,7 +115,6 @@ export default function ConstructionPage() {
             </p>
           </div>
           <div className="process-step">
-            <span>02</span>
             <h3>RCC &amp; Shell</h3>
             <p>
               Verified bar-bending schedules, cube testing, and laser-checked
@@ -124,7 +122,6 @@ export default function ConstructionPage() {
             </p>
           </div>
           <div className="process-step">
-            <span>03</span>
             <h3>MEP &amp; Proofing</h3>
             <p>
               Pressure-tested plumbing, concealed electrical conduits, and
@@ -132,7 +129,6 @@ export default function ConstructionPage() {
             </p>
           </div>
           <div className="process-step">
-            <span>04</span>
             <h3>Finish &amp; Handover</h3>
             <p>
               Joinery installation, stone polishing, 120-point snag inspection,

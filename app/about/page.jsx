@@ -48,7 +48,7 @@ export default function AboutPage() {
       <section className="services section-pad">
         <div className="section-head">
           <div>
-            <span className="eyebrow">01 / HOW WE THINK</span>
+            <span className="eyebrow">HOW WE THINK</span>
             <h2>
               One vision.
               <br />
@@ -65,7 +65,6 @@ export default function AboutPage() {
         <div className="values-grid">
           {studioValues.map((val) => (
             <div className="value-card" key={val.no}>
-              <span>{val.no}</span>
               <h3>{val.title}</h3>
               <p>{val.desc}</p>
             </div>
@@ -76,7 +75,7 @@ export default function AboutPage() {
       <section className="cap-section section-pad">
         <div className="section-head">
           <div>
-            <span className="eyebrow">02 / LEADERSHIP</span>
+            <span className="eyebrow">LEADERSHIP</span>
             <h2>
               The people behind
               <br />

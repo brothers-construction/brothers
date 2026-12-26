@@ -74,10 +74,10 @@ export default function MagazinePage() {
               Wardrobes, and False Ceilings.
             </p>
             <div className="page-hero-meta">
-              <span>01 · CONSTRUCTION</span>
-              <span>02 · MODULAR KITCHENS</span>
-              <span>03 · WARDROBES</span>
-              <span>04 · FALSE CEILINGS</span>
+              <span>CONSTRUCTION</span>
+              <span>MODULAR KITCHENS</span>
+              <span>WARDROBES</span>
+              <span>FALSE CEILINGS</span>
             </div>
           </div>
         </div>

@@ -100,7 +100,7 @@ export default function CaseStudyDetail({ project, related }) {
       <section className="case-overview section-pad">
         <div className="case-overview-grid">
           <div className="case-narrative">
-            <span className="eyebrow">01 / PROJECT BRIEF &amp; EXECUTION</span>
+            <span className="eyebrow">PROJECT BRIEF &amp; EXECUTION</span>
             <h2>
               Designed for flow.
               <br />
@@ -185,7 +185,7 @@ export default function CaseStudyDetail({ project, related }) {
                   </video>
                 </div>
                 <div className="case-video-caption">
-                  <span>FILM 0{idx + 1}</span>
+                  <span>SITE WALKTHROUGH</span>
                   <h3>{vid.title}</h3>
                 </div>
               </div>
@@ -197,9 +197,7 @@ export default function CaseStudyDetail({ project, related }) {
       <section className="case-zones section-pad" id="zones">
         <div className="cs-head-bar" style={{ marginBottom: '34px' }}>
           <div>
-            <span className="eyebrow">
-              {hasVideos ? '03 / ZONES DELIVERED' : '02 / ZONES DELIVERED'}
-            </span>
+            <span className="eyebrow">ZONES DELIVERED</span>
             <h2>
               Inside every{' '}
               <em>completed zone.</em>
@@ -245,9 +243,7 @@ export default function CaseStudyDetail({ project, related }) {
                   className="zone-img"
                   style={{ backgroundImage: `url(${zone.image})` }}
                 />
-                <span className="zone-index">
-                  {String(idx + 1).padStart(2, '0')} · {zone.tag.toUpperCase()}
-                </span>
+                <span className="zone-index">{zone.tag.toUpperCase()}</span>
               </div>
               <div className="zone-body">
                 <h3>{zone.title}</h3>
@@ -313,11 +309,7 @@ export default function CaseStudyDetail({ project, related }) {
             </div>
             <div className="zone-lightbox-bar">
               <div>
-                <span className="eyebrow">
-                  ZONE {String(lightboxIdx + 1).padStart(2, '0')} OF{' '}
-                  {String(visibleZones.length).padStart(2, '0')} ·{' '}
-                  {activeZone.tag.toUpperCase()}
-                </span>
+                <span className="eyebrow">{activeZone.tag.toUpperCase()}</span>
                 <h3>{activeZone.title}</h3>
                 <p>{activeZone.desc}</p>
               </div>
